@@ -1,52 +1,26 @@
-# Sagar Singh — Portfolio Website
+# Sagar Singh — Portfolio
 
-A responsive personal portfolio built with HTML5, CSS3 and vanilla JavaScript. It is designed to deploy directly to GitHub Pages without a build step.
+A responsive portfolio website for selected software engineering, applied AI and analytics projects. Built with semantic HTML, custom CSS and vanilla JavaScript. No package install or build step required.
 
-## Project structure
+## Preview
 
-```text
-portfolio/
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-├── assets/
-│   ├── images/
-│   │   └── profile.jpg
-│   └── documents/
-│       └── resume.pdf
-└── README.md
+From the repository root:
+
+```bash
+python -m http.server 8000
 ```
 
-## Run locally
+Open http://localhost:8000. The site supports mobile navigation, project filtering, keyboard navigation, reduced motion and direct résumé download.
 
-Open `index.html` in a browser. No package installation or build process is required.
+## Deployment
 
-## Publish using GitHub Pages
+This revision retains the original `CNAME`, résumé and portrait. The existing GitHub Pages root deployment can publish the static site without a build step. Review the draft, confirm the contact links and résumé, then merge when ready.
 
-1. Create a GitHub repository (for example, `portfolio`).
-2. Upload the contents of this folder to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)` folder, then save.
-6. Wait for GitHub Pages to publish the site and open the generated URL.
+## Maintenance
 
-## Personalize before publishing
-
-- Replace `assets/images/profile.jpg` with another portrait if desired, keeping the same filename.
-- Replace `assets/documents/resume.pdf` when your CV is updated.
-- Add verified project repository/demo links only when available.
-- Add certificate issuing organizations or a LeetCode profile link only after confirming the details.
-- The CV lists Chandauli as an education location; it is not presented as a confirmed current residence.
-
-## Features
-
-- Responsive desktop, tablet and mobile layout
-- Mobile navigation menu
-- Dark/light theme toggle with browser preference storage
-- Scroll progress indicator and reveal-on-scroll effects
-- Downloadable resume
-- Email, phone, LinkedIn and GitHub links
-
-Built with HTML, CSS and vanilla JavaScript.
+- Edit profile, project descriptions and links in `index.html`.
+- Update styles in `css/style.css`.
+- Replace the résumé at `assets/documents/resume.pdf` when needed.
+- Update the AetherGrid screenshot in `assets/images/aethergrid.jpg` to reflect its current dashboard.
+- The featured demo URL is from AetherGrid's README and previous deployment verification; other projects link to the public source repositories rather than promising live deployments.
+- Public contact information is limited to email and professional profile links; the original public PDF is retained and should be reviewed for personal contact details.
