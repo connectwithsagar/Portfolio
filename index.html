@@ -1,134 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Sagar Singh — Computer Science Engineering graduate, software developer and aspiring data analyst. Explore projects, skills and education.">
-  <meta name="theme-color" content="#0b1020">
-  <title>Sagar Singh | Developer Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sagar Singh — software developer exploring applied AI, backend engineering and data analytics. Explore selected projects and get in touch.">
+<meta name="theme-color" content="#f6f5ef">
+<title>Sagar Singh — Software Developer</title>
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
 </head>
 <body>
-  <div class="scroll-progress" id="scrollProgress"></div>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Sagar Singh home"><span class="brand-mark">S</span><span>Sagar<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
-        <a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="shell nav" aria-label="Main navigation">
+    <a class="wordmark" href="#home" aria-label="Sagar Singh home">sagar<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Menu <span>☰</span></button>
+    <div class="nav-links" id="navigation">
+      <a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a>
+      <a class="nav-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero shell" id="home" aria-labelledby="hero-heading">
+    <div class="hero-copy">
+      <div class="availability"><span></span> Open to entry-level opportunities</div>
+      <p class="intro">Hello, I'm Sagar Singh.</p>
+      <h1 id="hero-heading">Building software<br>with <em>intelligence.</em></h1>
+      <p class="hero-description">A computer science engineering graduate working across applied AI, backend development and data analytics. I build practical software around real-world problems.</p>
+      <div class="actions">
+        <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+        <a class="button outline" href="assets/documents/resume.pdf" download>Download résumé <span aria-hidden="true">↘</span></a>
       </div>
-      <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch theme">☼</button>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero section" id="home">
-      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <div class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE ENGINEERING GRADUATE</div>
-          <p class="hero-intro">Hello, I'm</p>
-          <h1>Sagar <span>Singh.</span></h1>
-          <h2>Building ideas with <span class="gradient-text">code & curiosity.</span></h2>
-          <p class="hero-description">I’m a Computer Science Engineering graduate interested in software development, AI/ML and data analytics. I enjoy turning ideas and data into practical, thoughtful solutions.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
-            <a class="btn btn-secondary" href="assets/documents/resume.pdf" download>Download Resume <span>↓</span></a>
-          </div>
-          <div class="hero-socials">
-            <a href="https://github.com/connectwithsagar" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a href="https://linkedin.com/in/sagar-singh/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            <a href="mailto:sagarsinghatwork@gmail.com">Email ↗</a>
-          </div>
-        </div>
-        <div class="hero-visual reveal">
-          <div class="photo-frame"><div class="photo-orbit orbit-a"></div><div class="photo-orbit orbit-b"></div>
-            <img src="assets/images/profile.jpg" alt="Portrait of Sagar Singh" class="profile-photo">
-            <div class="photo-label"><span class="label-icon">✦</span><span><strong>Curious mind.</strong><small>Continuous learner.</small></span></div>
-          </div>
-          <div class="floating-chip chip-code"><span>⌘</span> Problem solving</div>
-          <div class="floating-chip chip-data"><span>▥</span> Data & AI</div>
-        </div>
+      <div class="hero-links">
+        <a href="https://github.com/connectwithsagar">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/connectwithsagar/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://leetcode.com/u/connectwithsagar/">LeetCode <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="container hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span class="hero-location">Based in India</span></div>
-    </section>
-
-    <section class="section section-soft" id="about">
-      <div class="container two-column">
-        <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Driven by curiosity.<br><span class="gradient-text">Focused on building.</span></h2></div>
-        <div class="about-content reveal">
-          <p class="lead">I’m Sagar Singh, a Computer Science and Engineering graduate from Lovely Professional University.</p>
-          <p>My interests span programming, software development, artificial intelligence and data analytics. Through academic and personal projects, I have worked with languages and tools such as Java, Python, R, Kotlin, MySQL, Tableau and Power BI.</p>
-          <p>I enjoy learning new technologies, solving problems and developing projects that combine logical thinking with practical use.</p>
-          <div class="about-facts"><div><strong>4</strong><span>Featured projects</span></div><div><strong>100+</strong><span>LeetCode problems solved</span></div><div><strong>3</strong><span>Certifications</span></div></div>
-        </div>
+    </div>
+    <figure class="portrait">
+      <div class="portrait-frame"><img src="assets/images/profile.jpg" alt="Sagar Singh, wearing a navy suit" width="825" height="929" fetchpriority="high"></div>
+      <figcaption><strong>Sagar Singh</strong><span>Software developer · India</span></figcaption>
+    </figure>
+  </section>
+  <section class="work shell section" id="work" aria-labelledby="work-heading">
+    <div class="section-top"><div><p class="section-label">Portfolio</p><h2 id="work-heading">Selected work<span>.</span></h2></div><p>Projects exploring smarter systems, reliable applications and meaningful data.</p></div>
+    <article class="featured">
+      <div class="featured-copy"><p class="project-kind"><span class="featured-dot"></span> Featured project · Applied AI</p>
+        <h3>AetherGrid</h3><p class="feature-subtitle">Environmental intelligence for smarter cities.</p>
+        <p>Full-stack pollution monitoring with interactive maps, air-quality analytics, experimental forecasting and spatial hotspot detection.</p>
+        <ul class="feature-list"><li>Live environmental data and source provenance</li><li>Random forest forecasts and Haversine DBSCAN</li><li>React dashboard, Express API and WebSocket updates</li></ul>
+        <div class="tags"><span>TypeScript</span><span>React</span><span>Python</span><span>Node.js</span></div>
+        <div class="actions"><a class="button accent" href="https://pollution-management-system-1.onrender.com/">Live demo <span aria-hidden="true">↗</span></a><a class="button feature-outline" href="https://github.com/connectwithsagar/Pollution-Management-System">Source code <span aria-hidden="true">↗</span></a></div>
       </div>
-    </section>
-
-    <section class="section" id="education">
-      <div class="container">
-        <div class="section-heading centered reveal"><p class="eyebrow">02 / EDUCATION</p><h2>My academic <span class="gradient-text">journey.</span></h2><p class="section-subtitle">The foundations behind my technical interests and learning.</p></div>
-        <div class="timeline">
-          <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">2022 — 2026</div><div class="timeline-card"><div class="timeline-top"><div><h3>Bachelor of Technology</h3><p class="degree">Computer Science and Engineering</p></div><span class="score">7.37 CGPA</span></div><p class="institution">Lovely Professional University <span>·</span> Phagwara, Punjab</p></div></article>
-          <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">Apr 2019 — Mar 2021</div><div class="timeline-card"><div class="timeline-top"><div><h3>Intermediate</h3><p class="degree">Higher Secondary Education</p></div><span class="score">77%</span></div><p class="institution">Universal Public School <span>·</span> Chandauli, India</p></div></article>
-          <article class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">Apr 2017 — Mar 2019</div><div class="timeline-card"><div class="timeline-top"><div><h3>Matriculation</h3><p class="degree">Secondary Education</p></div><span class="score">89%</span></div><p class="institution">Swargiya Ramvilash Sikhshan Sansthan <span>·</span> Chandauli, India</p></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-soft" id="skills">
-      <div class="container">
-        <div class="section-heading reveal"><p class="eyebrow">03 / SKILLS</p><h2>Tools I work <span class="gradient-text">with.</span></h2><p class="section-subtitle">A growing toolkit across programming, analytics and application development.</p></div>
-        <div class="skills-grid">
-          <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Programming</h3><div class="tag-list"><span>Java</span><span>C</span><span>Python</span><span>R</span></div></article>
-          <article class="skill-card reveal"><div class="skill-icon">⌁</div><h3>Web Technologies</h3><div class="tag-list"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div></article>
-          <article class="skill-card reveal"><div class="skill-icon">▥</div><h3>Data & Analytics</h3><div class="tag-list"><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Tableau</span><span>Power BI</span><span>Excel</span></div></article>
-          <article class="skill-card reveal"><div class="skill-icon">◈</div><h3>Platforms & Tools</h3><div class="tag-list"><span>MySQL</span><span>Android Studio</span><span>Google Colab</span></div></article>
-          <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>AI / ML</h3><div class="tag-list"><span>RNN</span><span>TensorFlow</span><span>Keras</span></div></article>
-          <article class="skill-card reveal"><div class="skill-icon">↗</div><h3>Mobile & Soft Skills</h3><div class="tag-list"><span>Kotlin</span><span>Retrofit</span><span>REST APIs</span><span>Problem Solving</span><span>Teamwork</span></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-heading centered reveal"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects that show my <span class="gradient-text">curiosity.</span></h2><p class="section-subtitle">A selection of projects built while exploring software, machine learning and data.</p></div>
-        <div class="projects-grid">
-          <article class="project-card project-featured reveal"><div class="project-top"><span class="project-number">01</span><span class="project-date">AUG 2025</span></div><div class="project-art art-neural"><div class="neural-lines"></div><span class="art-symbol">RNN</span><span class="art-caption">SEQUENCE · TEXT GENERATION</span></div><div class="project-body"><p class="project-type">MACHINE LEARNING</p><h3>Recipe Generator Using RNN</h3><p>Built a text generation model trained on recipe datasets to generate new cooking instructions and meal ideas. Implemented preprocessing and model training, with Colab and Drive for experiment management.</p><div class="project-tags"><span>Python</span><span>RNN</span><span>TensorFlow/Keras</span><span>NumPy</span><span>Pandas</span></div></div></article>
-          <article class="project-card reveal"><div class="project-top"><span class="project-number">02</span><span class="project-date">AUG 2025</span></div><div class="project-art art-weather"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="art-caption">CLIMATE DATA · VISUALIZATION</span></div><div class="project-body"><p class="project-type">DATA ANALYTICS</p><h3>Weather Data Analysis</h3><p>Cleaned, transformed and analyzed city-level climate data. Created multi-line charts and heatmaps to explore climate trends across regions.</p><div class="project-tags"><span>Python</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span></div></div></article>
-          <article class="project-card reveal"><div class="project-top"><span class="project-number">03</span><span class="project-date">FEB 2025</span></div><div class="project-art art-snake"><div class="snake-board"><b></b><b></b><b></b><b></b><em></em></div><span class="art-caption">LOGIC · EVENT HANDLING</span></div><div class="project-body"><p class="project-type">DESKTOP GAME</p><h3>Snake Game</h3><p>Developed a classic Snake game featuring smooth movement, food consumption, score tracking and a game-over screen using Java desktop UI technologies.</p><div class="project-tags"><span>Java</span><span>Swing</span><span>JavaFX</span></div></div></article>
-          <article class="project-card reveal"><div class="project-top"><span class="project-number">04</span><span class="project-date">APR 2024</span></div><div class="project-art art-train"><div class="train-route"><span>DEL</span><i></i><i></i><i></i><span>NDLS</span></div><span class="art-caption">ANDROID · LIVE ROUTE DATA</span></div><div class="project-body"><p class="project-type">ANDROID APPLICATION</p><h3>Train Availability System</h3><p>Created an Android application to search trains between selected stations, fetching schedules and route details through Retrofit and a RapidAPI railway data source.</p><div class="project-tags"><span>Kotlin</span><span>Android</span><span>Retrofit</span><span>REST APIs</span></div></div></article>
-        </div>
-        <p class="project-note">Project descriptions are based on the information provided in my CV. Demo and repository links can be added when available.</p>
-      </div>
-    </section>
-
-    <section class="section section-soft" id="certifications">
-      <div class="container">
-        <div class="section-heading reveal"><p class="eyebrow">05 / CERTIFICATIONS & ACHIEVEMENTS</p><h2>Learning beyond <span class="gradient-text">the classroom.</span></h2></div>
-        <div class="credentials-layout">
-          <div class="cert-list">
-            <article class="cert-item reveal"><div class="cert-icon">✦</div><div><h3>GenAI for Everyone</h3><p>April 2024</p></div><span class="cert-arrow">↗</span></article>
-            <article class="cert-item reveal"><div class="cert-icon">▥</div><div><h3>Data Science: Foundations Using R</h3><p>March 2024</p></div><span class="cert-arrow">↗</span></article>
-            <article class="cert-item reveal"><div class="cert-icon">⌘</div><div><h3>Mastering Data Structures & Algorithms using C and C++</h3><p>February 2024</p></div><span class="cert-arrow">↗</span></article>
-          </div>
-          <aside class="achievement-card reveal"><div class="achievement-spark">✳</div><p class="eyebrow">PROBLEM SOLVING</p><strong>100<span>+</span></strong><h3>LeetCode problems solved</h3><p>Consistent practice in logical thinking, algorithms and data structures.</p><div class="achievement-line"></div><span class="achievement-foot">KEEP LEARNING. KEEP BUILDING.</span></aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-section" id="contact">
-      <div class="container contact-inner reveal"><p class="eyebrow">06 / GET IN TOUCH</p><h2>Have an opportunity<br>or idea? <span class="gradient-text">Let's connect.</span></h2><p class="contact-copy">I’m open to connecting about entry-level opportunities, projects and learning experiences in technology.</p><a class="btn btn-primary contact-cta" href="mailto:sagarsinghatwork@gmail.com">Say hello <span>↗</span></a>
-        <div class="contact-grid"><a href="mailto:sagarsinghatwork@gmail.com"><span>Email</span><strong>sagarsinghatwork@gmail.com ↗</strong></a><a href="tel:+918528779293"><span>Phone</span><strong>+91 8528779293 ↗</strong></a><a href="https://linkedin.com/in/sagar-singh/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Connect with me ↗</strong></a><a href="https://github.com/connectwithsagar" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>View my profile ↗</strong></a></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">S</span><span>Sagar<span class="brand-dot">.</span></span></a><p>Designed & built with curiosity by Sagar Singh.</p><a href="#home" class="back-top">Back to top ↑</a><span class="copyright">© <span id="year"></span> Sagar Singh</span></div></footer>
-  <script src="js/script.js"></script>
+      <figure class="feature-visual"><img src="assets/images/aethergrid.jpg" alt="AetherGrid dashboard screenshot showing air quality, weather, pollutants and forecast chart" width="1200" height="1055" loading="lazy"><figcaption>AetherGrid · Dashboard preview</figcaption></figure>
+    </article>
+    <div class="projects-top"><h3>More projects</h3><div class="filters" role="group" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="ai" aria-pressed="false">AI / ML</button><button type="button" data-filter="software" aria-pressed="false">Software</button><button type="button" data-filter="data" aria-pressed="false">Data</button></div></div>
+    <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
+    <div class="project-grid">
+      <article class="project-card" data-category="ai software"><div class="card-top"><p class="project-kind">Applied AI</p><span class="card-symbol" aria-hidden="true">✳</span></div><h4>Context-Adaptive LLM</h4><p>Multi-user conversational AI that combines Gemini responses with per-user memory and context retrieval.</p><div class="tags"><span>Python</span><span>Gemini</span><span>MongoDB</span><span>Gradio</span></div><a class="project-link" href="https://github.com/connectwithsagar/Multi-User_Context-Adaptive_LLM_System">View repository <span aria-hidden="true">↗</span></a></article>
+      <article class="project-card" data-category="ai"><div class="card-top"><p class="project-kind">Hackathon project</p><span class="card-symbol" aria-hidden="true">⌘</span></div><h4>ContextRetail AI</h4><p>A retail assistant proof of concept that combines customer preferences, store information and contextual signals.</p><div class="tags"><span>Python</span><span>Groq</span><span>Gradio</span></div><a class="project-link" href="https://github.com/connectwithsagar/GT_Hackathon">View repository <span aria-hidden="true">↗</span></a></article>
+      <article class="project-card" data-category="software"><div class="card-top"><p class="project-kind">Backend engineering</p><span class="card-symbol" aria-hidden="true">{ }</span></div><h4>Task Manager API</h4><p>A Java REST API for managing tasks and persisting application records in a relational database.</p><div class="tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div><a class="project-link" href="https://github.com/connectwithsagar/TaskManager">View repository <span aria-hidden="true">↗</span></a></article>
+      <article class="project-card" data-category="software ai"><div class="card-top"><p class="project-kind">Mobile development</p><span class="card-symbol" aria-hidden="true">▤</span></div><h4>Smart Study Companion</h4><p>Android learning assistant for scanning notes, producing summaries and generating quizzes, with an offline-first approach.</p><div class="tags"><span>Kotlin</span><span>ML Kit</span><span>Room</span></div><a class="project-link" href="https://github.com/connectwithsagar/Smart-Study">View repository <span aria-hidden="true">↗</span></a></article>
+      <article class="project-card" data-category="data"><div class="card-top"><p class="project-kind">Business intelligence</p><span class="card-symbol" aria-hidden="true">▥</span></div><h4>Healthcare Analytics</h4><p>Interactive Power BI report exploring hospital stays, billing, demographics and admissions across multiple years.</p><div class="tags"><span>Power BI</span><span>Data visualization</span></div><a class="project-link" href="https://github.com/connectwithsagar/powerbi-analytics-project">View repository <span aria-hidden="true">↗</span></a></article>
+      <article class="project-card" data-category="data"><div class="card-top"><p class="project-kind">Exploratory analytics</p><span class="card-symbol" aria-hidden="true">∿</span></div><h4>Weather Analysis</h4><p>Data cleaning, transformation and statistical visualization of weather patterns across cities.</p><div class="tags"><span>Python</span><span>Pandas</span><span>Matplotlib</span></div><a class="project-link" href="https://github.com/connectwithsagar/Weather-Analysis">View repository <span aria-hidden="true">↗</span></a></article>
+    </div>
+    <a class="all-projects" href="https://github.com/connectwithsagar?tab=repositories">Explore all GitHub repositories <span aria-hidden="true">↗</span></a>
+  </section>
+  <section class="about section" id="about" aria-labelledby="about-heading"><div class="shell about-grid">
+    <div><p class="section-label">About me</p><h2 id="about-heading">A curious mind.<br>A practical approach<span>.</span></h2><p class="about-lead">I enjoy making complex ideas understandable and turning them into useful software.</p></div>
+    <div><p>I'm a Computer Science and Engineering graduate from Lovely Professional University. My interests sit at the intersection of software engineering, artificial intelligence and data analysis. I especially enjoy building APIs, connecting systems, and making insights accessible through clean interfaces.</p><p>My focus is on writing maintainable code, learning through real projects, and improving how software handles data.</p><div class="education"><p class="section-label">Education</p><h3>B.Tech · Computer Science &amp; Engineering</h3><p>Lovely Professional University · 2022–2026</p><p class="education-score">7.37 CGPA</p></div></div>
+  </div></section>
+  <section class="skills shell section" id="skills" aria-labelledby="skills-heading">
+    <div class="section-top"><div><p class="section-label">Technical toolkit</p><h2 id="skills-heading">What I work with<span>.</span></h2></div><p>Technologies I have used across coursework, independent projects and continued learning.</p></div>
+    <div class="skills-grid"><article><h3>Languages</h3><p>Python · Java · Kotlin · TypeScript · JavaScript · SQL · R · C</p></article><article><h3>Application development</h3><p>React · Node.js · Express · Spring Boot · Android · REST APIs</p></article><article><h3>AI &amp; data</h3><p>Gemini · TensorFlow · Keras · Pandas · NumPy · Matplotlib</p></article><article><h3>Storage &amp; analytics</h3><p>MongoDB · MySQL · Room · Power BI · Tableau</p></article></div>
+    <div class="credentials"><h3>Certifications</h3><ul><li><span>GenAI for Everyone</span><time datetime="2024-04">Apr 2024</time></li><li><span>Data Science: Foundations Using R</span><time datetime="2024-03">Mar 2024</time></li><li><span>Mastering Data Structures &amp; Algorithms using C and C++</span><time datetime="2024-02">Feb 2024</time></li></ul></div>
+  </section>
+  <section class="contact" id="contact" aria-labelledby="contact-heading"><div class="shell contact-inner"><p class="section-label">Get in touch</p><h2 id="contact-heading">Let’s build<br>something <em>useful.</em></h2><p>Open to entry-level software development, applied AI and data opportunities. If you have a project, role or idea in mind, I'd like to hear from you.</p><a class="button accent" href="mailto:sagarsinghatwork@gmail.com">Send me an email <span aria-hidden="true">↗</span></a><div class="contact-links"><a href="mailto:sagarsinghatwork@gmail.com">sagarsinghatwork@gmail.com</a><a href="https://github.com/connectwithsagar">GitHub ↗</a><a href="https://www.linkedin.com/in/connectwithsagar/">LinkedIn ↗</a><a href="assets/documents/resume.pdf" download>Résumé ↓</a></div></div></section>
+</main>
+<footer class="shell footer"><a href="#home" class="wordmark">sagar<span>.</span></a><p>© <span id="year">2026</span> Sagar Singh</p><a href="#home">Back to top ↑</a></footer>
 </body>
 </html>
